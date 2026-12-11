@@ -18,5 +18,6 @@ void PhysicsObject::AddImpulse(const Vector3& impulse)
 
 void PhysicsObject::UpdatePhysics(float dt)
 {
-	//TODO
+	vel += accel * dt;
+	pos += vel * dt;
 }

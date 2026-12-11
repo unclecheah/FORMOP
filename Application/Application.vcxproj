@@ -170,6 +170,7 @@
     <ClCompile Include="Source\MeshBuilder.cpp" />
     <ClCompile Include="Source\BaseScene.cpp" />
     <ClCompile Include="Source\PhysicsObject.cpp" />
+    <ClCompile Include="Source\SceneBalls.cpp" />
     <ClCompile Include="Source\SceneDemo.cpp" />
     <ClCompile Include="Source\SceneFrameworkDemo.cpp" />
     <ClCompile Include="Source\Shader.cpp" />
@@ -188,6 +189,7 @@
     <ClInclude Include="Source\PhysicsObject.h" />
     <ClInclude Include="Source\Scene.h" />
     <ClInclude Include="Source\BaseScene.h" />
+    <ClInclude Include="Source\SceneBalls.h" />
     <ClInclude Include="Source\SceneDemo.h" />
     <ClInclude Include="Source\SceneFrameworkDemo.h" />
     <ClInclude Include="Source\Shader.hpp" />
